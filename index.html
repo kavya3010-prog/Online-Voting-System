@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Voting System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <div class="voting-box">
+      <h1>🗳 Online Voting System</h1>
+      <p class="subtitle">Vote for your favorite candidate</p>
+
+      <div class="candidate-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Candidate">
+        <h2>Rahul Sharma</h2>
+        <button onclick="vote('Rahul Sharma')">Vote</button>
+      </div>
+
+      <div class="candidate-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135789.png" alt="Candidate">
+        <h2>Priya Patel</h2>
+        <button onclick="vote('Priya Patel')">Vote</button>
+      </div>
+
+      <div class="candidate-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="Candidate">
+        <h2>Amit Verma</h2>
+        <button onclick="vote('Amit Verma')">Vote</button>
+      </div>
+
+      <div class="result-section">
+        <h3>Live Results</h3>
+
+        <p>Rahul Sharma: <span id="rahulVotes">0</span></p>
+        <p>Priya Patel: <span id="priyaVotes">0</span></p>
+        <p>Amit Verma: <span id="amitVotes">0</span></p>
+      </div>
+
+      <button class="reset-btn" onclick="resetVotes()">Reset Votes</button>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
